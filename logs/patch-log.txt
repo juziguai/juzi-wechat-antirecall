@@ -1,0 +1,7 @@
+[2026-10-09 19:56:46] BACKUP D:\Program Files (x86)\Weixin\4.1.13.65\Weixin.dll.h.bak (from 4.1.13.65)
+[2026-10-09 19:56:47] APPLY 4.1.13.65 ok=True sets=防撤回 changes=1 sha_before=8f7406a8a465e851ee10eaecccb572d0e5b4e00d480c770938c714c396097b74 sha_after=f689be5f488b373506cb0c0d15f9c505a8943d7c899d829558918ee297102468
+[2026-10-09 20:37:19] DRYRUN 4.1.13.65 changes=1
+[2026-10-09 20:37:53] APPLY 4.1.13.65 ok=True sets=撤回提示 changes=1 sha_before=f689be5f488b373506cb0c0d15f9c505a8943d7c899d829558918ee297102468 sha_after=de1bd7b01d72163e80cee1e9e80c5977371291ae6d10fa9630a70f367b49375e
+[2026-10-09 21:12:40] RESTORE ok=true
+[2026-10-09 21:17:47] EXPERIMENT1 skip-delete NOP@0x17D3482 ok=True
+[2026-10-09 21:43:28] EXPERIMENT2 skip-delete + allow-new-id ok=True
