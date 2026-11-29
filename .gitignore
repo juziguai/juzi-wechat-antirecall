@@ -1,0 +1,14 @@
+# ---- 本地私有 / 不随仓库发布 ----
+_local-archive/
+research/
+live-state.txt
+.venv/
+__pycache__/
+*.pyc
+
+# 日志: 追踪/补丁日志均不入库
+logs/*
+
+# ---- 编辑器 ----
+.vscode/
+.idea/
